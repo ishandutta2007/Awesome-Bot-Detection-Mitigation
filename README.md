@@ -168,13 +168,18 @@ Below is a detailed comparison of commercial enterprise Bot Management, WAAP, an
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Bot-Detection-Mitigation&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Bot-Detection-Mitigation&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Bot-Detection-Mitigation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Bot-Detection-Mitigation&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Bot Detection, Anti-Scraping, Browser Fingerprinting, and WAF Mitigation** tools helpful, please consider giving it a ⭐ on GitHub and sharing it with your security and infrastructure teams!
+Thank you for exploring **Awesome Bot Detection & Mitigation**! If you found this curated resource helpful, please consider:
+
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** it to customize or contribute improvements
+- 📢 **Sharing** it with your security, DevOps, and engineering teams
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
