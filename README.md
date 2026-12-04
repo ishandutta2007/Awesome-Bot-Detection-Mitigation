@@ -1,28 +1,18 @@
-# Awesome-Bot-Detection-Mitigation
+# 🛡️ Awesome Bot Detection & Mitigation
 
-## Top Bot Detection & Mitigation Ecosystem
+![Awesome Bot Detection & Mitigation Banner](assets/banner.svg)
 
-
+## Top Bot Detection, Anti-Scraping & WAF Mitigation Ecosystem
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=fla--square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Bot-Detection-Mitigation?style=social)](https://github.com/ishandutta2007/Awesome-Bot-Detection-Mitigation/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Bot-Detection-Mitigation?style=social)](https://github.com/ishandutta2007/Awesome-Bot-Detection-Mitigation/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -151,3 +141,49 @@ Below is a detailed comparison of commercial enterprise Bot Management, WAAP, an
 | **[HUMAN Security (Bot Defender)](https://humansecurity.com)** | **~$500M+ Valuation** ($200M+ raised; merged with **PerimeterX**) | 🧠 Enterprise cyber fraud and bot defense platform protecting 20+ trillion weekly interactions against account takeover, scraping, payment fraud, and ad fraud. | Behavioral telemetry, network/device graphs, ML anomaly models, mobile SDK | **Custom enterprise pricing** (Typically **~$3,000–$8,000+/month** based on traffic & modules) | **No permanent free tier**; custom enterprise risk audit & sandbox demo |
 
 | **[PerimeterX (Now HUMAN Bot Defender)](https://humansecurity.com/platform/bot-defender/)** | **Merged with HUMAN Security** ($140M+ pre-merger VC raised) | 🔍 Pioneer in client-side behavioral bot detection and **Code Defender**, now unified into HUMAN Security's **Bot Defender** suite for e-commerce, travel, and finance. | Client-side sensor JS, mobile SDKs, behavioral biometrics, edge enforcement | **Starts ~$3,000–$8,000+/month** (Licensed under HUMAN Security enterprise agreements) | **No permanent free tier**; 14–30 day guided enterprise POC/evaluation via HUMAN Security |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository & Stars | Category | Core Capabilities & Stack |
+|:---|:---|:---|
+| **[FingerprintJS](https://github.com/fingerprintjs/fingerprintjs)** <a href="https://github.com/fingerprintjs/fingerprintjs/stargazers"><img src="https://img.shields.io/github/stars/fingerprintjs/fingerprintjs?style=social&color=white" alt="FingerprintJS Stars"/></a> | 🔍 **Browser Fingerprinting** | High-accuracy client-side browser fingerprinting library (Canvas, WebGL, AudioContext, fonts) for fraud and bot detection. |
+| **[SafeLine WAF](https://github.com/chaitin/SafeLine)** <a href="https://github.com/chaitin/SafeLine/stargazers"><img src="https://img.shields.io/github/stars/chaitin/SafeLine/stargazers?style=social&color=white" alt="SafeLine Stars"/></a> | 🛡️ **Self-Hosted WAF** | Semantic-analysis reverse-proxy WAF with built-in anti-bot challenges, rate limiting, and dynamic JS protection. |
+| **[Anubis](https://github.com/TecharoHQ/anubis)** <a href="https://github.com/TecharoHQ/anubis/stargazers"><img src="https://img.shields.io/github/stars/TecharoHQ/anubis?style=social&color=white" alt="Anubis Stars"/></a> | ⚡ **Proof-of-Work Shield** | Lightweight HTTP reverse proxy that stops aggressive AI scrapers and headless bots using SHA-256 Proof-of-Work challenges. |
+| **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** <a href="https://github.com/crowdsecurity/crowdsec/stargazers"><img src="https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white" alt="CrowdSec Stars"/></a> | 🌐 **Collaborative IPS / WAF** | Open-source behavior-based intrusion prevention & crowdsourced IP reputation engine with Nginx/Traefik/Cloudflare bouncers. |
+| **[ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)** <a href="https://github.com/owasp-modsecurity/ModSecurity/stargazers"><img src="https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white" alt="ModSecurity Stars"/></a> | 🧱 **WAF Engine** | Industry-standard open-source cross-platform Web Application Firewall engine supporting OWASP Core Rule Set (CRS). |
+| **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** <a href="https://github.com/bunkerity/bunkerweb/stargazers"><img src="https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white" alt="BunkerWeb Stars"/></a> | 🔒 **Web Security Proxy** | Next-gen open-source WAF & reverse proxy featuring automated bot blocking, antibot CAPTCHA/PoW, and bad-ASN filtering. |
+| **[CreepJS](https://github.com/abrahamjuliot/creepjs)** <a href="https://github.com/abrahamjuliot/creepjs/stargazers"><img src="https://img.shields.io/github/stars/abrahamjuliot/creepjs?style=social&color=white" alt="CreepJS Stars"/></a> | 🕵️ **Anti-Spoof Telemetry** | Deep browser fingerprint & lie-detection suite exposing headless browsers, spoofed `navigator` APIs, and CDP automation. |
+| **[ALTCHA](https://github.com/altcha-org/altcha)** <a href="https://github.com/altcha-org/altcha/stargazers"><img src="https://img.shields.io/github/stars/altcha-org/altcha?style=social&color=white" alt="ALTCHA Stars"/></a> | 🧩 **PoW CAPTCHA Alternative** | Privacy-first, GDPR-compliant self-hosted Proof-of-Work CAPTCHA replacement with zero external tracking. |
+| **[JA4](https://github.com/FoxIO-LLC/ja4)** <a href="https://github.com/FoxIO-LLC/ja4/stargazers"><img src="https://img.shields.io/github/stars/FoxIO-LLC/ja4?style=social&color=white" alt="JA4 Stars"/></a> | 📡 **Network Fingerprinting** | Next-generation TLS, HTTP/2, and QUIC network fingerprinting suite for identifying automated HTTP clients at the edge. |
+| **[Coraza WAF](https://github.com/corazawaf/coraza)** <a href="https://github.com/corazawaf/coraza/stargazers"><img src="https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white" alt="Coraza WAF Stars"/></a> | ⚙️ **Go WAF Engine** | High-performance, ModSecurity-compatible Go WAF library with native Envoy, Caddy, and Traefik integrations. |
+| **[ClientJS](https://github.com/jackspirou/clientjs)** <a href="https://github.com/jackspirou/clientjs/stargazers"><img src="https://img.shields.io/github/stars/jackspirou/clientjs?style=social&color=white" alt="ClientJS Stars"/></a> | 🖥️ **Device Fingerprinting** | Lightweight JavaScript library for generating device and browser fingerprints without external dependencies. |
+| **[Cap.js](https://github.com/tiagorangel1/cap)** <a href="https://github.com/tiagorangel1/cap/stargazers"><img src="https://img.shields.io/github/stars/tiagorangel1/cap?style=social&color=white" alt="Cap.js Stars"/></a> | 🚀 **PoW CAPTCHA** | Fast, lightweight SHA-256 Proof-of-Work CAPTCHA alternative designed for modern web apps and APIs. |
+| **[mCaptcha](https://github.com/mCaptcha/mCaptcha)** <a href="https://github.com/mCaptcha/mCaptcha/stargazers"><img src="https://img.shields.io/github/stars/mCaptcha/mCaptcha?style=social&color=white" alt="mCaptcha Stars"/></a> | 🛡️ **Rate-Limiting PoW** | Rust-based Proof-of-Work anti-bot system that scales challenge difficulty dynamically under high request load. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Bot-Detection-Mitigation&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Bot-Detection-Mitigation&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Bot Detection, Anti-Scraping, Browser Fingerprinting, and WAF Mitigation** tools helpful, please consider giving it a ⭐ on GitHub and sharing it with your security and infrastructure teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a Pull Request to add new SaaS platforms, open-source anti-bot repositories, or fingerprinting standards.
+
+---
+
+## ⚖️ Disclaimer
+
+All trademarks, product names, and company valuations/pricing figures are the property of their respective owners and are provided for informational and educational comparison purposes only.
