@@ -8,7 +8,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=fla--square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Bot-Detection-Mitigation?style=social)](https://github.com/ishandutta2007/Awesome-Bot-Detection-Mitigation/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Bot-Detection-Mitigation?style=social)](https://github.com/ishandutta2007/Awesome-Bot-Detection-Mitigation/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Bot-Detection-Mitigation?style=social)](https://github.com/ishandutta2007/Awesome-Bot-Detection-Mitigation/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -148,7 +148,7 @@ Below is a detailed comparison of commercial enterprise Bot Management, WAAP, an
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
 
-| Repository & Stars | Category | Core Capabilities & Stack |
+| Repository & GitHub_Stars | Category | Core Capabilities & Stack |
 |:---|:---|:---|
 | **[FingerprintJS](https://github.com/fingerprintjs/fingerprintjs)** <a href="https://github.com/fingerprintjs/fingerprintjs/stargazers"><img src="https://img.shields.io/github/stars/fingerprintjs/fingerprintjs?style=social&color=white" alt="FingerprintJS Stars"/></a> | 🔍 **Browser Fingerprinting** | High-accuracy client-side browser fingerprinting library (Canvas, WebGL, AudioContext, fonts) for fraud and bot detection. |
 | **[SafeLine WAF](https://github.com/chaitin/SafeLine)** <a href="https://github.com/chaitin/SafeLine/stargazers"><img src="https://img.shields.io/github/stars/chaitin/SafeLine/stargazers?style=social&color=white" alt="SafeLine Stars"/></a> | 🛡️ **Self-Hosted WAF** | Semantic-analysis reverse-proxy WAF with built-in anti-bot challenges, rate limiting, and dynamic JS protection. |
